@@ -1,4 +1,4 @@
-# Comparing-Clasifier-Models
+# Comparing-Classifier-Models
 machine learning w scikit-learn
 
 I used the wine dataset for this experiment: wine = load_wine():
